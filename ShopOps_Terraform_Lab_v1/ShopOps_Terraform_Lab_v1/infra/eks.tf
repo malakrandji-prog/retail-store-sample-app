@@ -1,4 +1,4 @@
-resource "aws_eks_cluster" "shopops" {
+﻿resource "aws_eks_cluster" "shopops" {
   name     = var.cluster_name
   role_arn = var.cluster_role_arn
   version  = var.kubernetes_version
@@ -56,7 +56,7 @@ resource "aws_eks_addon" "ebs_csi" {
 resource "aws_eks_node_group" "shopops_v2" {
   cluster_name    = aws_eks_cluster.shopops.name
   node_group_name = "${var.cluster_name}-nodes-v2"
-  node_role_arn   = var.recovery_node_role_arn
+  node_role_arn   = var.node_role_arn
   subnet_ids      = aws_subnet.public[*].id
 
   capacity_type  = "ON_DEMAND"
