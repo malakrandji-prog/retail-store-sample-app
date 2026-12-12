@@ -1,0 +1,26 @@
+---
+# Source: kube-prometheus-stack/templates/prometheus/clusterrolebinding.yaml
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: shopops-monitoring-kube-pr-prometheus
+  labels:
+    app: kube-prometheus-stack-prometheus
+    
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/instance: shopops-monitoring
+    app.kubernetes.io/version: "96.2.0"
+    app.kubernetes.io/part-of: kube-prometheus-stack
+    chart: kube-prometheus-stack-96.2.0
+    release: "shopops-monitoring"
+    heritage: "Helm"
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: shopops-monitoring-kube-pr-prometheus
+subjects:
+  - kind: ServiceAccount
+    name: shopops-monitoring-kube-pr-prometheus
+    namespace: monitoring
+
+

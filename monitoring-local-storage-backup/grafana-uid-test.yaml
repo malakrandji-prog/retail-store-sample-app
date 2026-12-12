@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: grafana-uid-test
+  namespace: shopops-storage-test
+spec:
+  restartPolicy: Never
+  securityContext:
+    runAsUser: 472
+    runAsGroup: 472
+    fsGroup: 472
+  containers:
+    - name: test
+      image: busybox:1.36
+      command:
+        - sh
+        - -c
+        - "echo 'Grafana UID 472 write test successful' > /data/grafana-uid-test.txt && cat /data/grafana-uid-test.txt && sleep 3600"
+      volumeMounts:
+        - name: test-volume
+          mountPath: /data
+  volumes:
+    - name: test-volume
+      persistentVolumeClaim:
+        claimName: local-storage-test-pvc

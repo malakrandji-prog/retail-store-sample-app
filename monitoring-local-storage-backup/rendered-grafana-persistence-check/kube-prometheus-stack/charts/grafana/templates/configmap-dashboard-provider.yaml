@@ -1,0 +1,28 @@
+---
+# Source: kube-prometheus-stack/charts/grafana/templates/configmap-dashboard-provider.yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  labels:
+    helm.sh/chart: grafana-15.0.0
+    app.kubernetes.io/name: grafana
+    app.kubernetes.io/instance: shopops-monitoring
+    app.kubernetes.io/version: "13.4.0"
+  name: shopops-monitoring-grafana-config-dashboards
+  namespace: monitoring
+data:
+  provider.yaml: |-
+    apiVersion: 1
+    providers:
+      - name: 'sidecarProvider'
+        orgId: 1
+        folder: ''
+        folderUid: ''
+        type: file
+        disableDeletion: false
+        allowUiUpdates: false
+        updateIntervalSeconds: 30
+        options:
+          foldersFromFilesStructure: false
+          path: /tmp/dashboards
+

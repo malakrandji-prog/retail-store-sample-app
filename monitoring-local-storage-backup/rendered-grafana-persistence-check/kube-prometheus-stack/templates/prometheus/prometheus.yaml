@@ -1,0 +1,100 @@
+---
+# Source: kube-prometheus-stack/templates/prometheus/prometheus.yaml
+apiVersion: monitoring.coreos.com/v1
+kind: Prometheus
+metadata:
+  name: shopops-monitoring-kube-pr-prometheus
+  namespace: monitoring
+  labels:
+    app: kube-prometheus-stack-prometheus
+    
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/instance: shopops-monitoring
+    app.kubernetes.io/version: "96.2.0"
+    app.kubernetes.io/part-of: kube-prometheus-stack
+    chart: kube-prometheus-stack-96.2.0
+    release: "shopops-monitoring"
+    heritage: "Helm"
+spec:
+  automountServiceAccountToken: true
+  alerting:
+    alertmanagers:
+      - namespace: monitoring
+        name: shopops-monitoring-kube-pr-alertmanager
+        port: http-web
+        pathPrefix: "/"
+        apiVersion: v2
+  image: "quay.io/prometheus/prometheus:v3.17.0-distroless"
+  imagePullPolicy: "IfNotPresent"
+  version: "v3.17.0-distroless"
+  externalUrl: http://shopops-monitoring-kube-pr-prometheus.monitoring:9090
+  nodeSelector:
+    kubernetes.io/os: linux
+  paused: false
+  replicas: 1
+  shards: 1
+  logLevel:  "info"
+  logFormat:  logfmt
+  listenLocal: false
+  enableOTLPReceiver: false
+  enableAdminAPI: false
+  scrapeInterval: 30s
+  resources:
+    limits:
+      cpu: 500m
+      memory: 1Gi
+    requests:
+      cpu: 200m
+      memory: 512Mi
+  retention: "2d"
+  retentionSize: "2GB"
+  tsdb:
+    outOfOrderTimeWindow: 0s
+  walCompression: true
+  routePrefix: "/"
+  serviceAccountName: shopops-monitoring-kube-pr-prometheus
+  serviceMonitorSelector:
+    matchLabels:
+      release: "shopops-monitoring"
+
+  serviceMonitorNamespaceSelector: {}
+  podMonitorSelector:
+    matchLabels:
+      release: "shopops-monitoring"
+
+  podMonitorNamespaceSelector: {}
+  probeSelector:
+    matchLabels:
+      release: "shopops-monitoring"
+
+  probeNamespaceSelector: {}
+  securityContext:
+    fsGroup: 2000
+    runAsGroup: 2000
+    runAsNonRoot: true
+    runAsUser: 1000
+    seccompProfile:
+      type: RuntimeDefault
+  ruleNamespaceSelector: {}
+  ruleSelector:
+    matchLabels:
+      release: "shopops-monitoring"
+
+  scrapeConfigSelector:
+    matchLabels:
+      release: "shopops-monitoring"
+
+  scrapeConfigNamespaceSelector: {}
+  affinity:
+    podAntiAffinity:
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - weight: 100
+        podAffinityTerm:
+          topologyKey: kubernetes.io/hostname
+          labelSelector:
+            matchExpressions:            
+            - {key: app.kubernetes.io/name, operator: In, values: [prometheus]}
+            - {key: app.kubernetes.io/instance, operator: In, values: [shopops-monitoring-kube-pr-prometheus]}
+  portName: http-web
+  hostNetwork: false
+

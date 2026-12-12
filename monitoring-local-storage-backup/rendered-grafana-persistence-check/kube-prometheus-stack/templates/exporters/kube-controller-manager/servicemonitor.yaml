@@ -1,0 +1,42 @@
+---
+# Source: kube-prometheus-stack/templates/exporters/kube-controller-manager/servicemonitor.yaml
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: shopops-monitoring-kube-pr-kube-controller-manager
+  namespace: monitoring
+  labels:
+    app: kube-prometheus-stack-kube-controller-manager
+    
+    app.kubernetes.io/managed-by: Helm
+    app.kubernetes.io/instance: shopops-monitoring
+    app.kubernetes.io/version: "96.2.0"
+    app.kubernetes.io/part-of: kube-prometheus-stack
+    chart: kube-prometheus-stack-96.2.0
+    release: "shopops-monitoring"
+    heritage: "Helm"
+spec:
+  jobLabel: jobLabel
+  
+  selector:
+    matchLabels:
+      app: kube-prometheus-stack-kube-controller-manager
+      release: "shopops-monitoring"
+  namespaceSelector:
+    matchNames:
+      - "kube-system"
+  endpoints:
+  - port: http-metrics
+    authorization:
+      credentials:
+        key: token
+        name: 'shopops-monitoring-kube-pr-prometheus-token'
+      type: Bearer
+    scheme: https
+    tlsConfig:
+      ca:
+        configMap:
+          key: ca.crt
+          name: kube-root-ca.crt
+      insecureSkipVerify: true
+

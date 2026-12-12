@@ -1,0 +1,152 @@
+﻿[
+    {
+        "title":  "Alertmanager / Overview",
+        "uid":  "alertmanager-overview",
+        "url":  "/d/alertmanager-overview/alertmanager-overview"
+    },
+    {
+        "title":  "CoreDNS",
+        "uid":  "vkQ0UHxik",
+        "url":  "/d/vkQ0UHxik/coredns"
+    },
+    {
+        "title":  "etcd",
+        "uid":  "c2f4e12cdf69feb95caa41a5a1b423d9",
+        "url":  "/d/c2f4e12cdf69feb95caa41a5a1b423d9/etcd"
+    },
+    {
+        "title":  "Grafana Overview",
+        "uid":  "6be0s85Mk",
+        "url":  "/d/6be0s85Mk/grafana-overview"
+    },
+    {
+        "title":  "Kubernetes / API server",
+        "uid":  "09ec8aa1e996d6ffcd6817bbaff4db1b",
+        "url":  "/d/09ec8aa1e996d6ffcd6817bbaff4db1b/kubernetes-api-server"
+    },
+    {
+        "title":  "Kubernetes / Compute Resources /  Multi-Cluster",
+        "uid":  "b59e6c9f2fcbe2e16d77fc492374cc4f",
+        "url":  "/d/b59e6c9f2fcbe2e16d77fc492374cc4f/kubernetes-compute-resources-multi-cluster"
+    },
+    {
+        "title":  "Kubernetes / Compute Resources / Cluster",
+        "uid":  "efa86fd1d0c121a26444b636a3f509a8",
+        "url":  "/d/efa86fd1d0c121a26444b636a3f509a8/kubernetes-compute-resources-cluster"
+    },
+    {
+        "title":  "Kubernetes / Compute Resources / Namespace (Pods)",
+        "uid":  "85a562078cdf77779eaa1add43ccec1e",
+        "url":  "/d/85a562078cdf77779eaa1add43ccec1e/kubernetes-compute-resources-namespace-pods"
+    },
+    {
+        "title":  "Kubernetes / Compute Resources / Namespace (Workloads)",
+        "uid":  "a87fb0d919ec0ea5f6543124e16c42a5",
+        "url":  "/d/a87fb0d919ec0ea5f6543124e16c42a5/kubernetes-compute-resources-namespace-workloads"
+    },
+    {
+        "title":  "Kubernetes / Compute Resources / Node (Pods)",
+        "uid":  "200ac8fdbfbb74b39aff88118e4d1c2c",
+        "url":  "/d/200ac8fdbfbb74b39aff88118e4d1c2c/kubernetes-compute-resources-node-pods"
+    },
+    {
+        "title":  "Kubernetes / Compute Resources / Nodes Overview",
+        "uid":  "058020e04168bfdea0c52269cb699df2",
+        "url":  "/d/058020e04168bfdea0c52269cb699df2/kubernetes-compute-resources-nodes-overview"
+    },
+    {
+        "title":  "Kubernetes / Compute Resources / Pod",
+        "uid":  "6581e46e4e5c7ba40a07646395ef7b23",
+        "url":  "/d/6581e46e4e5c7ba40a07646395ef7b23/kubernetes-compute-resources-pod"
+    },
+    {
+        "title":  "Kubernetes / Compute Resources / Workload",
+        "uid":  "a164a7f0339f99e89cea5cb47e9be617",
+        "url":  "/d/a164a7f0339f99e89cea5cb47e9be617/kubernetes-compute-resources-workload"
+    },
+    {
+        "title":  "Kubernetes / Controller Manager",
+        "uid":  "72e0e05bef5099e5f049b05fdc429ed4",
+        "url":  "/d/72e0e05bef5099e5f049b05fdc429ed4/kubernetes-controller-manager"
+    },
+    {
+        "title":  "Kubernetes / Kubelet",
+        "uid":  "3138fa155d5915769fbded898ac09fd9",
+        "url":  "/d/3138fa155d5915769fbded898ac09fd9/kubernetes-kubelet"
+    },
+    {
+        "title":  "Kubernetes / Networking / Cluster",
+        "uid":  "ff635a025bcfea7bc3dd4f508990a3e9",
+        "url":  "/d/ff635a025bcfea7bc3dd4f508990a3e9/kubernetes-networking-cluster"
+    },
+    {
+        "title":  "Kubernetes / Networking / Namespace (Pods)",
+        "uid":  "8b7a8b326d7a6f1f04244066368c67af",
+        "url":  "/d/8b7a8b326d7a6f1f04244066368c67af/kubernetes-networking-namespace-pods"
+    },
+    {
+        "title":  "Kubernetes / Networking / Namespace (Workload)",
+        "uid":  "bbb2a765a623ae38130206c7d94a160f",
+        "url":  "/d/bbb2a765a623ae38130206c7d94a160f/kubernetes-networking-namespace-workload"
+    },
+    {
+        "title":  "Kubernetes / Networking / Pod",
+        "uid":  "7a18067ce943a40ae25454675c19ff5c",
+        "url":  "/d/7a18067ce943a40ae25454675c19ff5c/kubernetes-networking-pod"
+    },
+    {
+        "title":  "Kubernetes / Networking / Workload",
+        "uid":  "728bf77cc1166d2f3133bf25846876cc",
+        "url":  "/d/728bf77cc1166d2f3133bf25846876cc/kubernetes-networking-workload"
+    },
+    {
+        "title":  "Kubernetes / Persistent Volumes",
+        "uid":  "919b92a8e8041bd567af9edab12c840c",
+        "url":  "/d/919b92a8e8041bd567af9edab12c840c/kubernetes-persistent-volumes"
+    },
+    {
+        "title":  "Kubernetes / Proxy",
+        "uid":  "632e265de029684c40b21cb76bca4f94",
+        "url":  "/d/632e265de029684c40b21cb76bca4f94/kubernetes-proxy"
+    },
+    {
+        "title":  "Kubernetes / Scheduler",
+        "uid":  "2e6b6a3b4bddf1427b3a55aa1311c656",
+        "url":  "/d/2e6b6a3b4bddf1427b3a55aa1311c656/kubernetes-scheduler"
+    },
+    {
+        "title":  "Kubernetes / Views / Global",
+        "uid":  "k8s_views_global",
+        "url":  "/d/k8s_views_global/kubernetes-views-global"
+    },
+    {
+        "title":  "Node Exporter / AIX",
+        "uid":  "7e0a61e486f727d763fb1d86fdd629c2",
+        "url":  "/d/7e0a61e486f727d763fb1d86fdd629c2/node-exporter-aix"
+    },
+    {
+        "title":  "Node Exporter / MacOS",
+        "uid":  "629701ea43bf69291922ea45f4a87d37",
+        "url":  "/d/629701ea43bf69291922ea45f4a87d37/node-exporter-macos"
+    },
+    {
+        "title":  "Node Exporter / Nodes",
+        "uid":  "7d57716318ee0dddbac5a7f451fb7753",
+        "url":  "/d/7d57716318ee0dddbac5a7f451fb7753/node-exporter-nodes"
+    },
+    {
+        "title":  "Node Exporter / USE Method / Cluster",
+        "uid":  "3e97d1d02672cdd0861f4c97c64f89b2",
+        "url":  "/d/3e97d1d02672cdd0861f4c97c64f89b2/node-exporter-use-method-cluster"
+    },
+    {
+        "title":  "Node Exporter / USE Method / Node",
+        "uid":  "fac67cfbe174d3ef53eb473d73d9212f",
+        "url":  "/d/fac67cfbe174d3ef53eb473d73d9212f/node-exporter-use-method-node"
+    },
+    {
+        "title":  "Prometheus / Overview",
+        "uid":  "9fa0d141-d019-4ad7-8bc5-42196ee308bd",
+        "url":  "/d/9fa0d141-d019-4ad7-8bc5-42196ee308bd/prometheus-overview"
+    }
+]

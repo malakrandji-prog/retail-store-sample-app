@@ -1,0 +1,39 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shopops-storage-test
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: local-storage-test-pvc
+  namespace: shopops-storage-test
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: shopops-local-storage
+  resources:
+    requests:
+      storage: 1Gi
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: local-storage-test
+  namespace: shopops-storage-test
+spec:
+  restartPolicy: Never
+  containers:
+    - name: test
+      image: busybox:1.36
+      command:
+        - sh
+        - -c
+        - "echo 'ShopOps local storage test successful' > /data/storage-test.txt && cat /data/storage-test.txt && sleep 3600"
+      volumeMounts:
+        - name: test-volume
+          mountPath: /data
+  volumes:
+    - name: test-volume
+      persistentVolumeClaim:
+        claimName: local-storage-test-pvc

@@ -1,0 +1,2 @@
+﻿NAME              	NAMESPACE 	REVISION	UPDATED                              	STATUS  	CHART                       	APP VERSION
+shopops-monitoring	monitoring	2       	2026-12-11 17:12:00.5062903 +0100 CET	deployed	kube-prometheus-stack-96.2.0	v0.95.2    
